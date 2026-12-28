@@ -40,7 +40,7 @@ Made and tested on **one** laptop with an RTX 4050 (6 GB). Other computers have 
 | B | Bag | G | Snowball |
 | Esc | Menu | | |
 
-Keyboard keys can be changed in *Settings > Keyboard*. A controller works too.
+Keyboard keys can be changed in *Settings > Keyboard*. Xbox-type controllers work too. PlayStation controllers are not supported directly yet: add the game to Steam as a non-Steam game and start it from there with Steam Input on (not tested).
 
 ## Pictures
 
